@@ -1,0 +1,91 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+.navbar {
+  /* position:fixed; */
+
+  position: sticky;
+  top: 0;
+  width: 100%;
+  margin-top: 20px;
+}
+.navbar ul {
+  list-style-type: none;
+
+  background-color: #333;
+}
+
+/* 
+inline: Elements flow within text, don’t start on a new line, and can’t set width/height.
+
+block: Elements start on a new line and take full width by default; width/height can be set.
+
+inline-block: Behaves like inline (stays in line), but allows setting width and height like block.
+  
+  */
+
+.navbar li {
+  display: inline-block;
+}
+
+.navbar li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+.navbar li a:hover {
+  background-color: #111;
+}
+
+/* **************************** */
+
+.container {
+  width: 100%;
+  max-width: 600px;
+  position: relative;
+}
+
+.cover {
+  position: relative;
+  width: 100%;
+  z-index: 1;
+}
+
+.container-text {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  padding: 10px;
+  z-index: 2;
+}
+/* ********************************************************************************* */
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+  background-color: #f9f9f9;
+  width: 80%;
+  margin: 0 auto;
+}
+
+.photo {
+  width: 30%;
+  background-color: white;
+  padding: 10px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.photo img {
+  width: 100%;
+  padding: 10px 20px;
+}
